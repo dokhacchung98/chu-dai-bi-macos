@@ -1,0 +1,9 @@
+.DS_Store
+ChuDaiBiCorner.app/
+dist/
+*.dmg
+*.dmg.sha256
+scripts/prepare_buddha
+scripts/generate_icon
+build/
+.build/

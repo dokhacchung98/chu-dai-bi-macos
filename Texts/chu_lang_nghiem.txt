@@ -1,0 +1,570 @@
+SYMBOL|☸
+TITLE|Đại Phật Đảnh
+TITLE|Thủ Lăng Nghiêm Thần Chú
+INVOCATION|Nam Mô Lăng Nghiêm Hội Thượng Phật Bồ Tát
+INVOCATION|Nam Mô Lăng Nghiêm Hội Thượng Phật Bồ Tát
+INVOCATION|Nam Mô Lăng Nghiêm Hội Thượng Phật Bồ Tát
+SYMBOL|☸
+TITLE|Đệ Nhất
+VERSE|Nam mô tát đát tha
+VERSE|Tô già đa da
+VERSE|A ra ha đế
+VERSE|Tam miệu tam bồ đà tỏa
+VERSE|Nam mô tát đát tha
+VERSE|Phật đà cu tri sắc ni sam
+VERSE|Nam mô tát bà
+VERSE|Bột đà bột địa
+VERSE|Tát đa bệ tệ
+VERSE|Nam mô tát đa nẩm
+VERSE|Tam miệu tam bồ đà
+VERSE|Cu tri nẩm
+VERSE|Ta xá ra bà ca
+VERSE|Tăng già nẩm
+VERSE|Nam mô lô kê a la hán đa nẩm
+VERSE|Nam mô tô lô đa ba na nẩm
+VERSE|Nam mô ta yết rị đà dà di nẩm
+VERSE|Nam mô lô kê tam miệu dà đa nẩm
+VERSE|Tam miệu dà ba ra
+VERSE|Để ba đa na nẩm
+VERSE|Nam mô đề bà ly sắc nỏa
+VERSE|Nam mô tất đà da
+VERSE|Tỳ địa da
+VERSE|Đà ra ly sắc nỏa
+VERSE|Xá ba noa
+VERSE|Yết ra ha
+VERSE|Ta ha ta ra ma tha nẩm
+VERSE|Nam mô bạt ra ha ma ni
+VERSE|Nam mô nhơn dà ra da
+VERSE|Nam mô bà dà bà đế
+VERSE|Lô đà ra da
+VERSE|Ô ma bát đế
+VERSE|Ta hê dạ da
+VERSE|Nam mô bà dà bà đế
+VERSE|Na ra dả
+VERSE|Noa da
+VERSE|Bàn dá ma ha tam mộ đà da
+VERSE|Nam mô tất yết rị đa da
+VERSE|Nam mô bà dà bà đế
+VERSE|Ma ha ca ra da
+VERSE|Địa rị bác lặc na
+VERSE|Dà ra tỳ đà ra
+VERSE|Ba noa ca ra da
+VERSE|A địa mục đế
+VERSE|Thi ma xá na nê
+VERSE|Bà tất nê
+VERSE|Ma đát rị dà noa
+VERSE|Nam mô tất yết rị đa da
+VERSE|Nam mô bà dà bà đế
+VERSE|Đa tha dà đa câu ra da
+VERSE|Nam mô bát đầu ma câu ra da
+VERSE|Nam mô bạc xà ra câu ra da
+VERSE|Nam mô ma ni câu ra da
+VERSE|Nam mô dà xà câu ra da
+VERSE|Nam mô bà dà bà đế
+VERSE|Đế rị trà
+VERSE|Du ra tây na
+VERSE|Ba ra ha ra noa ra xà da
+VERSE|Đa tha dà đa da
+VERSE|Nam mô bà dà bà đế
+VERSE|Nam mô a di đa bà da
+VERSE|Đa tha dà đa da
+VERSE|A ra ha đế
+VERSE|Tam miệu tam bồ đà da
+VERSE|Nam mô bà dà bà đế
+VERSE|A sô bệ da
+VERSE|Đa tha dà đa da
+VERSE|A ra ha đế
+VERSE|Tam miệu tam bồ đà da
+VERSE|Nam mô bà dà bà đế
+VERSE|Bệ xa xà da
+VERSE|Câu lô phệ trụ rị da
+VERSE|Bác ra bà ra xà da
+VERSE|Đa tha dà đa da
+VERSE|Nam mô bà dà bà đế
+VERSE|Tam bổ sư bí đa
+VERSE|Tát lân nại ra lặc xà da
+VERSE|Đa tha dà đa da
+VERSE|A ra ha đế
+VERSE|Tam miệu tam bồ đà da
+VERSE|Nam mô bà dà bà đế
+VERSE|Xá kê dã mẫu na duệ
+VERSE|Đa tha dà đa da
+VERSE|A ra ha đế
+VERSE|Tam miệu tam bồ đà da
+VERSE|Nam mô bà dà bà đế
+VERSE|Lặc đát na kê đô ra xà da
+VERSE|Đa tha dà đa da
+VERSE|A ra ha đế
+VERSE|Tam miệu tam bồ đà da
+VERSE|Đế biều
+VERSE|Nam mô tát yết rị đa
+VERSE|Ế đàm bà dà bà đa
+VERSE|Tát đác tha dà đô sắc ni sam
+VERSE|Tát đác đa bát đác lam
+VERSE|Nam mô a bà ra thị đam
+VERSE|Bác ra đế
+VERSE|Dương kỳ ra
+VERSE|Tát ra bà
+VERSE|Bộ đa yết ra ha
+VERSE|Ni yết ra ha
+VERSE|Yết ca ra ha ni
+VERSE|Bạt ra bí địa da
+VERSE|Sất đà nể
+VERSE|A ca ra
+VERSE|Mật rị trụ
+VERSE|Bát rị đác ra da
+VERSE|Nảnh yết rị
+VERSE|Tát ra bà
+VERSE|Bàn đà na
+VERSE|Mục xoa ni
+VERSE|Tát ra bà
+VERSE|Đột sắc tra
+VERSE|Đột tất phạm
+VERSE|Bát na nể
+VERSE|Phạt ra ni
+VERSE|Giả đô ra
+VERSE|Thất đế nẩm
+VERSE|Yết ra ha
+VERSE|Ta ha tát ra nhã xà
+VERSE|Tỳ đa băng ta na yết rị
+VERSE|A sắc tra băng xá đế nẩm
+VERSE|Na xoa sát đác ra nhã xà
+VERSE|Ba ra tát đà na yết rị
+VERSE|A sắc tra nẩm
+VERSE|Ma ha yết ra ha nhã xà
+VERSE|Tỳ đa băng tát na yết rị
+VERSE|Tát bà xá đô lô
+VERSE|Nể bà ra nhã xà
+VERSE|Hô lam đột tất phạp
+VERSE|Nan giá na xá ni
+VERSE|Bí sa xá
+VERSE|Tất đác ra
+VERSE|A kiết ni
+VERSE|Ô đà ca ra nhã xà
+VERSE|A bát ra thị đa câu ra
+VERSE|Ma ha bác ra chiến trì
+VERSE|Ma ha điệp đa
+VERSE|Ma ha đế xà
+VERSE|Ma ha thuế đa xà bà ra
+VERSE|Ma ha bạt ra bàn đà ra
+VERSE|Bà tất nể
+VERSE|A rị da đa ra
+VERSE|Tỳ rị câu tri
+VERSE|Thệ bà tỳ xà da
+VERSE|Bạt xà ra ma lễ để
+VERSE|Tỳ xá lô đa
+VERSE|Bột đằng dõng ca
+VERSE|Bạt xà ra chế hắt na a giá
+VERSE|Ma ra chế bà
+VERSE|Bát ra chất đa
+VERSE|Bạt xà ra thiện trì
+VERSE|Tỳ xá ra giá
+VERSE|Phiến đa xá
+VERSE|Bệ để bà
+VERSE|Bổ thị đa
+VERSE|Tô ma lô ba
+VERSE|Ma ha thuế đa
+VERSE|A rị da đa ra
+VERSE|Ma ha bà ra a bác ra
+VERSE|Bạt xà ra thương yết ra chế bà
+VERSE|Bạt xà ra câu ma rị
+VERSE|Câu lam đà rị
+VERSE|Bạt xà ra hắt tát đa giá
+VERSE|Tỳ địa da
+VERSE|Kiền dá na
+VERSE|Ma rị ca
+VERSE|Khuất tô mẫu
+VERSE|Bà yết ra đá na
+VERSE|Bệ lô giá na
+VERSE|Câu rị da
+VERSE|Dạ ra thố
+VERSE|Sắc ni sam
+VERSE|Tỳ chiếc lam bà ma ni giá
+VERSE|Bạt xà ra ca na ca ba ra bà
+VERSE|Lồ xà na
+VERSE|Bạt xà ra đốn trỉ giá
+VERSE|Thuế đa giá
+VERSE|Ca ma ra
+VERSE|Sát sa thi
+VERSE|Ba ra bà
+VERSE|Ế đế di đế
+VERSE|Mẫu đà ra
+VERSE|Yết noa
+VERSE|Ta bệ ra sám
+VERSE|Quật phạm đô
+VERSE|Ấn thố na mạ mạ tỏa
+SYMBOL|☸
+TITLE|Đệ Nhị
+VERSE|Ô hồng
+VERSE|Rị sắc yết noa
+VERSE|Bác lặc xá tất đa
+VERSE|Tát đác tha
+VERSE|Già đô sắc ni sam
+VERSE|Hổ hồng đô lô ung
+VERSE|Chiêm bà na
+VERSE|Hổ hồng đô lô ung
+VERSE|Tất đam bà na
+VERSE|Hổ hồng đô lô ung
+VERSE|Ba ra sắc địa da
+VERSE|Tam bác xoa
+VERSE|Noa yết ra
+VERSE|Hổ hồng đô lô ung
+VERSE|Tát bà dược xoa
+VERSE|Hắt ra sát ta
+VERSE|Yết ra ha nhã xà
+VERSE|Tỳ đằng băng tát na yết ra
+VERSE|Hổ hồng đô lô ung
+VERSE|Giả đô ra
+VERSE|Thi để nẩm
+VERSE|Yết ra ha
+VERSE|Ta ha tát ra nẩm
+VERSE|Tỳ đằng băng tát na ra
+VERSE|Hổ hồng đô lô ung
+VERSE|Ra xoa
+VERSE|Bà già phạm
+VERSE|Tát đác tha
+VERSE|Già đô sắc ni sam
+VERSE|Ba ra điểm
+VERSE|Xà kiết rị
+VERSE|Ma ha ta ha tát ra
+VERSE|Bột thọ ta ha tát ra
+VERSE|Thất rị sa
+VERSE|Câu tri ta ha tát nê
+VERSE|Đế lệ a tệ đề thị bà rị đa
+VERSE|Tra tra anh ca
+VERSE|Ma ha bạt xà lô đà ra
+VERSE|Đế rị bồ bà na
+VERSE|Man trà ra
+VERSE|Ô hồng
+VERSE|Ta tất đế
+VERSE|Bạt bà đô
+VERSE|Mạ mạ
+VERSE|Ấn thố na mạ mạ tỏa
+SYMBOL|☸
+TITLE|Đệ Tam
+VERSE|Ra xà bà dạ
+VERSE|Chủ ra bạt dạ
+VERSE|A kỳ ni bà dạ
+VERSE|Ô đà ca bà dạ
+VERSE|Tỳ xa bà dạ
+VERSE|Xá tát đa ra bà dạ
+VERSE|Bà ra chước yết ra bà dạ
+VERSE|Đột sắc xoa bà dạ
+VERSE|A xá nể bà dạ
+VERSE|A ca ra
+VERSE|Mật rị trụ bà dạ
+VERSE|Đà ra nị bộ di kiếm
+VERSE|Ba già ba đà bà dạ
+VERSE|Ô ra ca bà đa bà dạ
+VERSE|Lặc xà đàn trà bà dạ
+VERSE|Na dà bà dạ
+VERSE|Tỳ điều đát bà dạ
+VERSE|Tô ba ra noa bà dạ
+VERSE|Dược xoa yết ra ha
+VERSE|Ra xoa tư yết ra ha
+VERSE|Tất rị đa yết ra ha
+VERSE|Tỳ xá giá yết ra ha
+VERSE|Bô đa yết ra ha
+VERSE|Cưu bàn trà yết ra ha
+VERSE|Bổ đơn na yết ra ha
+VERSE|Ca tra bổ đơn na yết ra ha
+VERSE|Tất kiền độ yết ra ha
+VERSE|A bá tất ma ra yết ra ha
+VERSE|Ô đàn ma đà yết ra ha
+VERSE|Xa dạ yết ra ha
+VERSE|Hê rị bà đế yết ra ha
+VERSE|Xả đa ha rị nẩm
+VERSE|Yết bà ha rị nẩm
+VERSE|Lô địa ra ha rị nẩm
+VERSE|Mang ta ha rị nẩm
+VERSE|Mê đà ha rị nẩm
+VERSE|Ma xà ha rị nẩm
+VERSE|Xà đa ha rị nữ
+VERSE|Thị tỷ đa ha rị nẩm
+VERSE|Tỳ đa ha rị nẩm
+VERSE|Bà đa ha rị nẩm
+VERSE|A du giá ha rị nữ
+VERSE|Chất đa ha rị nữ
+VERSE|Đế sam tát bệ sam
+VERSE|Tát bà yết ra ha nẩm
+VERSE|Tỳ đà dạ xà
+VERSE|Sân đà dạ di
+VERSE|Kê ra dạ di
+VERSE|Ba rị bạt ra giả ca
+VERSE|Hất rị đởm
+VERSE|Tỳ đà dạ xà
+VERSE|Sân đà dạ di
+VERSE|Kê ra dạ di
+VERSE|Trà diễn ni
+VERSE|Hất rị đởm
+VERSE|Tỳ đà dạ xà
+VERSE|Sân đà dạ di
+VERSE|Kê ra dạ di
+VERSE|Ma ha bát du bát đác dạ
+VERSE|Lô đà ra
+VERSE|Hất rị đởm
+VERSE|Tỳ đà dạ xà
+VERSE|Sân đà dạ di
+VERSE|Kê ra dạ di
+VERSE|Na ra dạ noa
+VERSE|Hất rị đởm
+VERSE|Tỳ đà dạ xà
+VERSE|Sân đà dạ di
+VERSE|Kê ra dạ di
+VERSE|Đát đỏa dà lô trà tây
+VERSE|Hất rị đởm
+VERSE|Tỳ đà dạ xà
+VERSE|Sân đà dạ di
+VERSE|Kê ra dạ di
+VERSE|Ma ha ca ra
+VERSE|Ma đác rị già noa
+VERSE|Hất rị đởm
+VERSE|Tỳ đà dạ xà
+VERSE|Sân đà dạ di
+VERSE|Kê ra dạ di
+VERSE|Ca ba rị ca
+VERSE|Hất rị đởm
+VERSE|Tỳ đà dạ xà
+VERSE|Sân đà dạ di
+VERSE|Kê ra dạ di
+VERSE|Xà dạ yết ra
+VERSE|Ma độ yết ra
+VERSE|Tát bà ra tha ta đạt na
+VERSE|Hất rị đởm
+VERSE|Tỳ đà dạ xà
+VERSE|Sân dà dạ di
+VERSE|Kê ra dạ di
+VERSE|Giả đốt ra
+VERSE|Bà kỳ nể
+VERSE|Hất rị đởm
+VERSE|Tỳ đà dạ xà
+VERSE|Sân đà dạ di
+VERSE|Kê ra dạ di
+VERSE|Tỳ rị dương hất rị tri
+VERSE|Nan đà kê sa ra
+VERSE|Dà noa bác đế
+VERSE|Sách hê dạ
+VERSE|Hất rị đởm
+VERSE|Tỳ đà dạ xà
+VERSE|Sân đà dạ di
+VERSE|Kê ra dạ di
+VERSE|Na yết na xá ra bà noa
+VERSE|Hất rị đởm
+VERSE|Tỳ đà dạ xà
+VERSE|Sân đà dạ di
+VERSE|Kê ra dạ di
+VERSE|A la hán
+VERSE|Hất rị đởm
+VERSE|Tỳ đà dạ xà
+VERSE|Sân đà dạ di
+VERSE|Kê ra dạ di
+VERSE|Tỳ đa ra dà
+VERSE|Hất rị đởm
+VERSE|Tỳ đà dạ xà
+VERSE|Sân đà dạ di
+VERSE|Kê ra dạ di
+VERSE|Bạt xà ra ba nể
+VERSE|Câu hê dạ câu hê dạ
+VERSE|Ca địa bát đế
+VERSE|Hất rị đởm
+VERSE|Tỳ đà dạ xà
+VERSE|Sân đà dạ di
+VERSE|Kê ra dạ di
+VERSE|Ra xoa vỏng
+VERSE|Bà dà phạm
+VERSE|Ấn thố na mạ mạ tỏa
+SYMBOL|☸
+TITLE|Đệ Tứ
+VERSE|Bà dà phạm
+VERSE|Tát đác đa bát đác ra
+VERSE|Nam mô tý đô đế
+VERSE|A tất đa na ra lặc ca
+VERSE|Ba ra bà
+VERSE|Tất phổ tra
+VERSE|Tỳ ca tát đác đa bát đế rị
+VERSE|Thập phật ra thập phật ra
+VERSE|Đà ra đà ra
+VERSE|Tần đà ra tần đà ra
+VERSE|Sân đà sân đà
+VERSE|Hổ hồng hổ hồng
+VERSE|Phấn tra phấn tra phấn tra phấn tra phấn tra
+VERSE|Ta ha
+VERSE|Hê hê phấn
+VERSE|A mâu ca da phấn
+VERSE|A ba ra đề ha da phấn
+VERSE|Ba ra bà ra đà phấn
+VERSE|A tố ra
+VERSE|Tỳ đà ra
+VERSE|Ba ca phấn
+VERSE|Tát bà đề bệ tệ phấn
+VERSE|Tát bà na dà tệ phấn
+VERSE|Tát bà dược xoa tệ phấn
+VERSE|Tát bà kiền thát bà tệ phấn
+VERSE|Tát bà bổ đơn na tệ phấn
+VERSE|Ca tra bổ đơn na tệ phấn
+VERSE|Tát bà đột lang chỉ đế tệ phấn
+VERSE|Tát bà đột sáp tỷ lê
+VERSE|Hất sắc đế tệ phấn
+VERSE|Tát bà thập bà lê tệ phấn
+VERSE|Tát bà a bá tất ma lê tệ phấn
+VERSE|Tát bà xá ra bà noa tệ phấn
+VERSE|Tát bà địa đế kê tệ phấn
+VERSE|Tát bà đát ma đà kê tệ phấn
+VERSE|Tát bà tệ đà da
+VERSE|Ra thệ giá lê tệ phấn
+VERSE|Xà dạ yết ra
+VERSE|Ma độ yết ra
+VERSE|Tát bà ra tha ta đà kê tệ phấn
+VERSE|Tỳ địa dạ
+VERSE|Giá lê tệ phấn
+VERSE|Giả đô ra
+VERSE|Phược kỳ nể tệ phấn
+VERSE|Bạt xà ra
+VERSE|Câu ma rị;
+VERSE|Tỳ đà dạ
+VERSE|La thệ tệ phấn
+VERSE|Ma ha ba ra đinh dương
+VERSE|Xoa kỳ rị tệ phấn
+VERSE|Bạt xà ra thương yết ra dạ
+VERSE|Ba ra trượng kỳ ra xà da phấn
+VERSE|Ma ha ca ra dạ
+VERSE|Ma ha mạt đát rị ca noa
+VERSE|Nam mô ta yết rị đa da phấn
+VERSE|Tỷ sắc noa tỳ duệ phấn
+VERSE|Bột ra ha mâu ni duệ phấn
+VERSE|A kỳ ni duệ phấn
+VERSE|Ma ha yết rị duệ phấn
+VERSE|Yết ra đàn tri duệ phấn
+VERSE|Miệc đát rị duệ phấn
+VERSE|Lao đát rị duệ phấn
+VERSE|Giá văn trà duệ phấn
+VERSE|Yết la ra đác rị duệ phấn
+VERSE|Ca bát rị duệ phấn
+VERSE|A địa mục chất đa
+VERSE|Ca thi ma xá na
+VERSE|Bà tư nể duệ phấn
+VERSE|Diễn kiết chất
+VERSE|Tát đỏa bà tỏa
+VERSE|Mạ mạ ấn thố na mạ mạ tỏa
+SYMBOL|☸
+TITLE|Đệ Ngũ
+VERSE|Đột sắc tra chất đa
+VERSE|A mạt đác rị chất đa
+VERSE|Ô xà ha ra
+VERSE|Dà ba ha ra
+VERSE|Lô địa ra ha ra
+VERSE|Ta bà ha ra
+VERSE|Ma xà ha ra
+VERSE|Xà đa ha ra
+VERSE|Thị tỉ đa ha ra
+VERSE|Bạt lược dạ ha ra
+VERSE|Kiền đà ha ra
+VERSE|Bố sữ ba ha ra
+VERSE|Phả ra ha ra
+VERSE|Bà tả ha ra
+VERSE|Bát ba chất đa
+VERSE|Đột sắc tra chất đa
+VERSE|Lao đà ra chất đa
+VERSE|Dược xoa yết ra ha
+VERSE|Ra sát ta yết ra ha
+VERSE|Bế lệ đa yết ra ha
+VERSE|Tỳ xá giá yết ra ha
+VERSE|Bộ đa yết ra ha
+VERSE|Cưu bàn trà yết ra ha
+VERSE|Tất kiền đà yết ra ha
+VERSE|Ô đát ma đà yết ra ha
+VERSE|Xa dạ yết ra ha
+VERSE|A bá tất ma ra yết ra ha
+VERSE|Trạch khê cách
+VERSE|Trà kỳ ni yết ra ha
+VERSE|Rị phật đế yết ra ha
+VERSE|Xà di ca yết ra ha
+VERSE|Xá câu ni yết ra ha
+VERSE|Lao đà ra
+VERSE|Nan địa ca yết ra ha
+VERSE|A lam bà yết ra ha
+VERSE|Kiền độ ba ni yết ra ha
+VERSE|Thập phạt ra
+VERSE|Yên ca hê ca
+VERSE|Trị đế dược ca
+VERSE|Đát lệ đế dược ca
+VERSE|Giả đột thác ca
+VERSE|Ni đề thập phạt ra
+VERSE|Tỉ sam ma thập phạt ra
+VERSE|Bạt để ca
+VERSE|Tỷ để ca
+VERSE|Thất lệ sắc mật ca
+VERSE|Ta nể bát để ca
+VERSE|Tát bà thập phạt ra
+VERSE|Thất lô kiết đế
+VERSE|Mạt đà bệ đạt lô chế kiếm
+VERSE|A ỷ lô kiềm
+VERSE|Mục khê lô kiềm
+VERSE|Yết rị đột lô kiềm
+VERSE|Yết ra ha
+VERSE|Yết lam yết noa du lam
+VERSE|Đản đa du lam
+VERSE|Hất rị dạ du lam
+VERSE|Mạt mạ du lam
+VERSE|Bạt rị thất bà du lam
+VERSE|Tỷ lật sắc tra du lam
+VERSE|Ô đà ra du lam
+VERSE|Yết tri du lam
+VERSE|Bạt tất đế du lam
+VERSE|Ô lô du lam
+VERSE|Thường dà du lam
+VERSE|Hắc tất đa du lam
+VERSE|Bạt đà du lam
+VERSE|Ta phòng án dà
+VERSE|Bát ra trượng dà du lam
+VERSE|Bộ đa tỷ đa trà
+VERSE|Trà kỳ ni
+VERSE|Thập bà ra
+VERSE|Đà đột lô ca
+VERSE|Kiến đốt lô kiết tri
+VERSE|Bà lộ đa tỳ
+VERSE|Tát bát lô
+VERSE|Ha lăng già
+VERSE|Du sa đát ra
+VERSE|Ta na yết ra
+VERSE|Tỳ sa dụ ca
+VERSE|A kỳ ni
+VERSE|Ô đà ca
+VERSE|Mạt ra bệ ra
+VERSE|Kiến đa ra
+VERSE|A ca ra
+VERSE|Mật rị đốt
+VERSE|Đát liểm bộ ca
+VERSE|Địa lật lặc tra
+VERSE|Tỷ rị sắc chất ca
+VERSE|Tát bà na câu ra
+VERSE|Tứ dẫn dà tệ
+VERSE|Yết ra rị dược xoa
+VERSE|Đác ra sô
+VERSE|Mạt ra thị
+VERSE|Phệ đế sam
+VERSE|Ta bệ sam
+VERSE|Tất đát đa bát đác ra
+VERSE|Ma ha bạt xà lô
+VERSE|Sắc ni sam
+VERSE|Ma ha bát lặc trượng kỳ lam
+VERSE|Dạ ba đột đà
+VERSE|Xá dụ xà na
+VERSE|Biện đát lệ noa
+VERSE|Tỳ đà da
+VERSE|Bàn đàm ca lô di
+VERSE|Đế thù
+VERSE|Bàn đàm ca lô di
+VERSE|Bát ra tỳ đà
+VERSE|Bàn đàm ca lô di
+VERSE|Đát điệt tha
+VERSE|Án
+VERSE|A na lệ
+VERSE|Tỳ xá đề
+VERSE|Bệ ra
+VERSE|Bạt xà ra
+VERSE|Đà rị
+VERSE|Bàn đà bàn đà nể
+VERSE|Bạt xà ra bán ni phấn
+VERSE|Hổ hồng, đô lô ung phấn
+VERSE|Ta bà ha
